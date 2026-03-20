@@ -38,7 +38,7 @@ Portal turístico focado em **visual impactante**. Este projeto explora componen
 
 ## 🚀 Como acessar
 
-Confira o resultado: [LINK_DO_GITHUB_PAGES]
+Confira o resultado: (https://brnponto9.github.io/projeto03-revisao-bootstrap/)
 
  
 
